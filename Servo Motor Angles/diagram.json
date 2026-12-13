@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 67.8, "left": -19.8, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": -88.4, "left": 163.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "servo1:GND", "uno:GND.1", "#8f4814", [ "h-67.2" ] ],
+    [ "servo1:V+", "uno:5V", "red", [ "h-192", "v307.3", "h172.8" ] ],
+    [ "servo1:PWM", "uno:9", "orange", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
