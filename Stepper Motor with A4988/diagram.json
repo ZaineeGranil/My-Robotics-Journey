@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 144.6, "left": -67.8, "attrs": {} },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper1",
+      "top": -188.39,
+      "left": 278.83,
+      "attrs": { "size": "17" }
+    },
+    { "type": "wokwi-a4988", "id": "drv1", "top": -4.8, "left": 148.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "drv1:VDD", "uno:5V", "green", [ "h48.15", "v336.08", "h-138.2" ] ],
+    [ "drv1:STEP", "uno:3", "green", [ "h-28.8", "v48", "h34.4" ] ],
+    [ "drv1:ENABLE", "uno:5", "green", [ "h-38.4", "v115.2", "h25" ] ],
+    [ "drv1:RESET", "drv1:SLEEP", "green", [ "h-9.6", "v9.6" ] ],
+    [ "drv1:MS1", "drv1:MS2", "green", [ "h-9.6", "v9.6" ] ],
+    [ "drv1:MS2", "drv1:MS3", "green", [ "h-9.6", "v9.6" ] ],
+    [ "drv1:MS3", "uno:GND.1", "green", [ "h-28.8", "h-77.1" ] ],
+    [ "drv1:GND.1", "uno:GND.2", "black", [ "v0.08", "h38.55", "v316.8", "h-119.1" ] ],
+    [ "drv1:DIR", "uno:4", "green", [ "h-19.2", "v28.8", "h15.3" ] ],
+    [ "stepper1:A+", "drv1:1A", "green", [ "v0" ] ],
+    [ "stepper1:A-", "drv1:1B", "green", [ "v0" ] ],
+    [ "stepper1:B+", "drv1:2A", "green", [ "v0" ] ],
+    [ "stepper1:B-", "drv1:2B", "green", [ "v28.8", "h-0.01" ] ]
+  ],
+  "dependencies": {}
+}
